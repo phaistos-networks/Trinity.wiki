@@ -16,6 +16,14 @@ However, search egines repeatedly use the traditional static `docid` ordering, w
  ordered by ascending document id(monotonically increasing), which permits a reduced inverted index size and efficien
 t retrieval.
 
+## Segment
+In Trinity, a segment is a self-contained index, with its own terms dictionary(or otherwise logic and data used for resolving terms), posting lists, and other data.  They can be created in isolation at any time and can be used along with potentially more segments(as index sources) in query executions by the execution engine.
+
+
+## Index Source
+An index source provides term resolution and posting list decoders to the execution engine. They may also provide a set of documents that have been updated or deleted when the index source has been created. 
+The execution engine deals with index sources. Please see `index_source.h` comments.
+
 ## Termspaces
 There are no persistent, fixed term integer IDs in Trinity. When you are creating segments or other index
  sources, you are indexing terms. The utility class `Trinity::SegmentIndexSession` is using integer IDs 
