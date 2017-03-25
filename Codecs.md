@@ -1,4 +1,4 @@
-Trinity relies on implementations of codecs for creating and accessing segments/index sources. See [concepts](Concepts) for how more information on those concepts. You should read codecs.h, where all classes/interfaces and methods are documented. 
+Trinity relies on implementations of codecs for creating and accessing segments/index sources. See [concepts](Concepts) for more information on those concepts. You should read codecs.h, where all classes/interfaces and methods are documented. 
 
 Two codecs are included in the Trinity distribution. One based on Google’s codec described in [Challenges in Building Large-Scale Information Retrieval Systems](https://static.googleusercontent.com/media/research.google.com/en//people/jeff/WSDM09-keynote.pdf) by Jeff Dean, and another based on the default codec of the open source [Apache Lucene](https://lucene.apache.org/core/). 
 
