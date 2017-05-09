@@ -12,7 +12,7 @@ $> clang++ -std=c++1z -I ${TRINITY_BASEDIR} -L ${TRINITY_BASEDIR} -lthe_trinity 
 This example assumes that environment variable TRINITY_BASEDIR is set to the Trinity codebase directory and 
 that your application is implemented in google_search.cpp
 
-Please note that Trinity requires clang++17 support (hence the use of -std=c++1z option). If you need support for C++14 (C++11 won't be supported; it doesn't support generalised lambda capture semantics), you should be able to accomplish it easily by modifying the codebase accordingly.
+Please note that Trinity requires C++17 support (hence the use of -std=c++1z option). If you need support for C++14 (C++11 won't be supported; it doesn't support generalised lambda capture semantics), you should be able to accomplish it easily by modifying the codebase accordingly.
 
 
 ## Dependancies
