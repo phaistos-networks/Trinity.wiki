@@ -3,6 +3,7 @@
 // consider the token instances in the query to score based on proximity
 // In a future update, this implementation will be updated to demonstrate how you can take advantage of rep(etitions) and
 // how you could go about scoring based on payload.
+
 struct MatchesHandler final
     : public MatchedIndexDocumentsFilter
 {
@@ -208,4 +209,5 @@ struct MatchesHandler final
 
                 return ConsiderResponse::Continue;
         }
+};
 ```
