@@ -67,7 +67,7 @@ int main(int argc, char *argv[])
                 ConsiderResponse consider(const matched_document &match) override final
                 {
                         // Just print the document ID
-                        Print("Martched ", match.id, "\n");
+                        Print("Matched document ", match.id, "\n");
                         return ConsiderResponse::Continue;
                 }
         };
