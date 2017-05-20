@@ -1,3 +1,6 @@
+Please check [Query Understanding blog posts](https://queryunderstanding.com); It covers lots of various aspects and tasks related to queries and IR.
+
+
 ## Inverted Index
 From [On Inverted Index Compression for Search Engine Efficiency](http://www.dcs.gla.ac.uk/%7Ecraigm/publications/catena14compression.pdf):
 For each unique indexed term, the inverted index contains a `posting list`, where each _posting_ contains
