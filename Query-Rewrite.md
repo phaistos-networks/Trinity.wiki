@@ -31,3 +31,6 @@ Trinity::rwrite_query(q, 512, 3, [](const auto &runCtx,
 ```
 
 You should check out `queries_rewrite.h` -- the semantics and species are described in the comments.
+
+---
+Please read [Query Understanding](http://queryunderstanding.com) blog posts on query rewrites, expansion, segmentation, etc.
