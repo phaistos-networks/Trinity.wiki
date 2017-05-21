@@ -1,0 +1,6 @@
+- [Query Understanding](https://queryunderstanding.com) : A great resource for understanding queries, how they are used, and how they can be rewritten to provide better results. Query rewriting is extremely important. See [Query-Rewrite](Query-Rewrite)
+- [Apache Lucene](https://lucene.apache.org) : The most popular open source IR technology. I have mixed feelings about it, but I recognise its importance.
+- [Elastic](https://www.elastic.co): Makers of Elastic Search, among other products.
+> Elasticsearch is a distributed, RESTful search and analytics engine capable of solving a growing number of use cases. As the heart of the Elastic Stack, it centrally stores your data so you can discover the expected and uncover the unexpected.
+- [BitFunnel](https://bitfunnel.org)
+> The goal of this site is to explain how BitFunnel works. We will cover the math and science in order to lay down a theoretical foundation, but to understand the algorithm in practice, it helps to see real, working code. For this reason, we have begun a new open source project which is a first attempt at translating the core ideas of BitFunnel into a general purpose library that can be used outside of the Bing data centers
