@@ -1,3 +1,4 @@
+- [Google's How Search Works](https://www.google.com/search/howsearchworks/): Google provides a useful overview of two of the main aspects of search engine technology. Crawling and Indexing, and Search Algorithms. 
 - [Query Understanding](https://queryunderstanding.com) : A great resource for understanding queries, how they are used, and how they can be rewritten to provide better results. Query rewriting is extremely important. See [Query-Rewrite](Query-Rewrite)
 - [Apache Lucene](https://lucene.apache.org) : The most popular open source IR technology. I have mixed feelings about it, but I recognise its importance.
 - [Elastic](https://www.elastic.co): Makers of Elastic Search, among other products.
