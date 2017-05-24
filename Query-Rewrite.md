@@ -33,4 +33,4 @@ Trinity::rwrite_query(q, 512, 3, [](const auto &runCtx,
 You should check out `queries_rewrite.h` -- the semantics and species are described in the comments.
 
 ---
-Please read [Query Understanding](http://queryunderstanding.com) blog posts on query rewrites, expansion, segmentation, etc.
+Please read [Query Understanding](http://queryunderstanding.com) blog posts on query rewrites, expansion, segmentation, etc. You should also check the '[Inside the Algolia Engine](https://blog.algolia.com/inside-the-algolia-engine-part-1-indexing-vs-search/)' blog posts, especially [part 2](https://blog.algolia.com/inside-the-algolia-engine-part-3-query-processing/) and and [part 6](https://blog.algolia.com/inside-the-engine-part-6-handling-synonyms-the-right-way/).
