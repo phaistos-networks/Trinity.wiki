@@ -6,3 +6,4 @@
 - [BitFunnel](https://bitfunnel.org)
 > The goal of this site is to explain how BitFunnel works. We will cover the math and science in order to lay down a theoretical foundation, but to understand the algorithm in practice, it helps to see real, working code. For this reason, we have begun a new open source project which is a first attempt at translating the core ideas of BitFunnel into a general purpose library that can be used outside of the Bing data centers
 - [Algolia](https://www.algolia.com/): A hosted SaaS search engine company. They build an impressive technology specifically tuned for performance(reduced latency) and prefix-based search.
+- [Inside the Algolia Engine](https://blog.algolia.com/inside-the-algolia-engine-part-1-indexing-vs-search/): This is a multi-part series describing the design and implementation of various aspects of the Algolia technology. Highly recommended.
