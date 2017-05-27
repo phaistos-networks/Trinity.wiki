@@ -20,3 +20,8 @@ Query q;
 q.parse(expression);
 ```
 You can specify a function in Query’s constructor or in the parse() method that is used to parse tokens from the expressions. Please refer to `queries.h` where `Trinity::Query`  is defined for more information. An expression is a `Trinity::str32_t`. Read more about [core constructs and limits](Common).
+
+## Optimiser
+When a query is executed by the execution engine (see `Trinity::exec_query()` implementation ), a 4-pass compiler/optimiser is responsible for building an `execution plan`, an execution tree from the query AST. That execution tree is optimised in order to prune it, re-arrange its nodes and otherwise translate the execution path resulted from a direct compilation of the query AST, to a highly compact and optimised representation that requires as few operations and checks as possible during document evaluation. 
+
+If you are so inclined, you can check the implementation in `exec.cpp`. If you come up with new optimizations (see `optimize_node()` in exec.cpp ), please send a PR so that others can take advantage of it.
