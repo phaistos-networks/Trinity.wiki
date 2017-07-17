@@ -1,7 +1,5 @@
 Trinity is a modern C++ information-retrieval library for building queries, indexing documents and other content, running queries and scoring documents matching them. It facilitates the development of search engines and other systems and applications that depend on that functionality, and has been designed with `simplicity, performance, modularity, composability, extensibility, and elegance` in mind. 
 
-This is the initial release and as such, new features and API extensions may come in later releases. It has been under development for 2 weeks, and will be updated frequently with improvements, enhancements and fixes to any potential issues reported.
-
 It's named after [Trinity in the Matrix movies](https://en.wikipedia.org/wiki/Trinity_(The_Matrix)), and it's also about the Trinity of (query, index, search) that are the core functions supported by the library.
 
 ---
