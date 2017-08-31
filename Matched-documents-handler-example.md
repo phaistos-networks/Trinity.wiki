@@ -38,8 +38,9 @@ struct MatchesHandler final
         tracked allTracked[Trinity::Limits::MaxQueryTokens];
         query_term_hits *allQTH[Trinity::Limits::MaxQueryTokens];
         std::vector<tracked_span> trackedSpans;
+        
 
-        void consider_sequence(const tokenpos_t pos, const uint16_t queryIndex, uint16_t *__restrict__ const span)
+        void consider_sequence(Trinity::DocWordsSpace *const dws, const tokenpos_t pos, const uint16_t queryIndex, uint16_t *__restrict__ const span)
         {
                 static constexpr bool trace{false};
 
@@ -62,9 +63,9 @@ struct MatchesHandler final
                 }
         }
 
-        ConsiderResponse consider(const matched_document &match) override final
+        void consider(const matched_document &match) override final
         {
-
+                auto *const dws{match.dws};
                 const auto totalMatchedTerms{match.matchedTermsCnt};
                 uint16_t rem{0}, remQTH{0};
                 uint32_t score{0};
@@ -133,7 +134,7 @@ struct MatchesHandler final
                                         {
                                                 uint16_t span{1};
 
-                                                consider_sequence(pos + 1, it->index + it->toNextSpan, &span);
+                                                consider_sequence(dws, pos + 1, it->index + it->toNextSpan, &span);
                                                 if (span != 1)
                                                         trackedSpans.push_back({it->index, it->termID, pos, span});
                                                 else
@@ -207,7 +208,7 @@ struct MatchesHandler final
         l10:;
                 // do whatever with (socre, match.id)
 
-                return ConsiderResponse::Continue;
+       
         }
 };
 ```
