@@ -24,7 +24,12 @@ If nothing fails, this will produce the library `libthe_trinity.a`.
 You can start using Trinity in your applications by linking against that library and adding Trinity's directory in the list of directories to be searched for header files using -I, like so:
 
 ```bash
-$> clang++ -std=c++1z -I ${TRINITY_BASEDIR} -l ${TRINITY_BASEDIR }/the_trinity google_search.cpp
+$> clang++ -std=c++1z -I ${TRINITY_BASEDIR} -L ${TRINITY_BASEDIR } \
+-lthe_trinity \
+-lSwitch/ext/FastPFor/build/FastPFor \
+-l Switch/ext_snappy/build/snappy   \
+-l Switch/ext/streamvbyte/build/streamvbyte_static
+google_search.cpp
 ```
 This example assumes that environment variable TRINITY_BASEDIR is set to the Trinity codebase directory and 
 that your application is implemented in google_search.cpp
