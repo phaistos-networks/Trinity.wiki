@@ -26,7 +26,7 @@ You can start using Trinity in your applications by linking against that library
 ```bash
 $> clang++ -std=c++1z -I ${TRINITY_BASEDIR} -L ${TRINITY_BASEDIR } \
 -lthe_trinity \
--lSwitch/ext/FastPFor/build/FastPFor \
+-l Switch/ext/FastPFor/build/FastPFor \
 -l Switch/ext_snappy/build/snappy   \
 -l Switch/ext/streamvbyte/build/streamvbyte_static
 google_search.cpp
